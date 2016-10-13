@@ -4,7 +4,7 @@ Allows users to create profile
 
 ### Expected Headers
 ```json
-{ 'x-powered-by': 'Express',
+{ "x-powered-by": "Express",
   'content-type': 'application/json; charset=utf-8',
   'content-length': '176',
   etag: 'W/"b0-oLrFRjOfGXnGCWvWsEZI+g"',
