@@ -14,3 +14,14 @@ This route is what allows an user to sign up in our app.
   "connection": "close", 
 } 
 ```
+
+### Expected Body:
+
+```json
+{ 
+  "email": 'laboris-ex@test.com' },
+  "_body": true,
+  "length": undefined,
+  "read": [Function] 
+}
+```
