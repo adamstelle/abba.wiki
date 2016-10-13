@@ -4,12 +4,15 @@ This route allows users to create bedrooms
 
 ### Expected Headers
 
-```{ 'x-powered-by': 'Express',
-  'content-type': 'application/json; charset=utf-8',
-  'content-length': '231',
-  etag: 'W/"e7-c+x13byafOPJ7jsSWntIFw"',
-  date: 'Thu, 13 Oct 2016 21:40:55 GMT',
-  connection: 'close' }```
+```json
+{ "x-powered-by": "Express",
+  "content-type": "application/json; charset=utf-8",
+  "content-length": "231",
+  "etag": "W/e7-c+x13byafOPJ7jsSWntIFw",
+  "date": "Thu, 13 Oct 2016 21:40:55 GMT",
+  "connection": "close" 
+}
+```
 
 ### Expected Body
 ```{ __v: 0,
