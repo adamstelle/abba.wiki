@@ -8,7 +8,8 @@ This route is what allows a user to sign up in our app.
   "content-length": "283",
   "etag": "W/11b-NeU0PyIqRKs7MsJ0uKYRrQ",
   "date": "Thu, 13 Oct 2016 21:32:52 GMT",
-  "connection": "close" }
+  "connection": "close"
+ }
 ```
 
 ## GET /api/residence/:id
