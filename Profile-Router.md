@@ -1,6 +1,6 @@
 ## POST /api/profile
 
-Allows users to create a profile.
+This route allows users to create a profile.
 
 ### Expected Headers
 ```json
@@ -27,7 +27,7 @@ Allows users to create a profile.
 
 ## GET, PUT, DELETE /api/profile/:profID
 
-Allows users to read, update, or delete their profile.
+This route allows users to read, update, or delete their profile.
 
 ### Expected Headers
 ```json
@@ -53,7 +53,7 @@ Allows users to read, update, or delete their profile.
 
 ## POST /api/profile/:profID/photo
 
-Allows users to upload a profile picture.
+This route allows users to upload a profile picture.
 
 ### Expected Headers
 ```json
@@ -79,7 +79,7 @@ Allows users to upload a profile picture.
 
 ## DELETE /api/profile/:profID/photo/:id
 
-Allows users to delete a profile picture.
+This route allows users to delete a profile picture.
 
 ### Expected Headers
 ```json
