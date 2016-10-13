@@ -2,7 +2,7 @@
 This route is what allows a user to sign up in our app.
 
 ### Expected Headers:
-```
+```json
 { 'x-powered-by': 'Express',
   'content-type': 'application/json; charset=utf-8',
   'content-length': '283',
