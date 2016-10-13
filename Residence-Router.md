@@ -1,5 +1,7 @@
 ## POST /api/residence
-This route is what allows a user to sign up in our app.
+
+### Description
+this endpoint allows an authorized user to create a residence.
 
 ### Expected Headers:
 * **Content-Type**: application/json
