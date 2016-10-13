@@ -59,7 +59,6 @@ This route is what allows a user to return a residence in our app.
 }
 
 ```
-## PUT /api/residence/:id
 
 ## DELETE /api/residence/:id
 This route is what allows a user to delete a residence using residence-Id in our app.
@@ -79,3 +78,4 @@ This route is what allows a user to delete a residence using residence-Id in our
 {}
 
 ```
+###  No PUT request
