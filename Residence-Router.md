@@ -3,7 +3,7 @@ This route is what allows a user to sign up in our app.
 
 ### Expected Headers:
 * **Content-Type**: application/json
-* **Authorization**: Bearer <token>
+* **Authorization**: Bearer `<token>`
 
 ### Expected Body:
 ```json
