@@ -17,7 +17,7 @@ This route allows users to create bedrooms
 ### Expected Body
 ```json
 {
- __v: 0,
+ "__v": 0,
   "type": "Private bedroom",
   "bedSize": "Queen",
   "bedType": "Air mattress",
@@ -48,7 +48,7 @@ This route allows users to read, update, and destroy bedrooms by referencing a s
 ### Expected Body
 ```json
 {
- __v: 0,
+ "__v": 0,
   "type": "Private bedroom",
   "bedSize": "Queen",
   "bedType": "Air mattress",
