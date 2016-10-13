@@ -33,7 +33,7 @@ Allows users to read, update, or delete their profile.
 ```json
 { "x-powered-by": "Express",
   "content-type": "application/json; charset=utf-8",
-  "content-length": '189',
+  "content-length": "189",
   "etag": "W/'bd-B/K69yxUsviVVDdVQo8Akw'",
   "date": "Thu, 13 Oct 2016 22:01:21 GMT",
   "connection": "close" }
