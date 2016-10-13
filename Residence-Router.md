@@ -10,11 +10,11 @@ This route is what allows a user to sign up in our app.
 { 
   "sqft": "300",
   "type": "apartment",
-  "street": "100 first street", // not required
+  "street": "100 first street", not-required
   "city": "seattle",
   "state": "WA",
   "zip": "12345",
-  "address": "100 first street, seattle, WA 12345", // not required
+  "address": "100 first street, seattle, WA 12345", not-required
 }
 
 ```
