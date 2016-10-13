@@ -8,7 +8,7 @@ This route is what allows an user to sign up in our app.
 { 
   "x-powered-by": "Express",
   "content-type": "text/html; charset=utf-8",
-  "content-length": "205",
+  "content-length": 205,
   "etag": "W/'cd-5gAhnPzDK6zmi72QxQa7OQ'",
   "date": "Thu, 13 Oct 2016 21:52:55 GMT",
   "connection": "close",
