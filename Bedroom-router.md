@@ -31,12 +31,15 @@ This route allows users to create bedrooms
 This route allows users to read, update, and destroy bedrooms by referencing a specific bedroom ID.
 
 ### Expected Headers
- ```{ 'x-powered-by': 'Express',
-  'content-type': 'application/json; charset=utf-8',
-  'content-length': '231',
-  etag: 'W/"e7-9pAr8FZY3row3QWqt7tSdQ"',
-  date: 'Thu, 13 Oct 2016 21:43:33 GMT',
-  connection: 'close' }```
+ ```json
+{ "x-powered-by": "Express",
+  "content-type": "application/json; charset=utf-8",
+  "content-length": "231",
+  "etag": "W/e7-c+x13byafOPJ7jsSWntIFw",
+  "date": "Thu, 13 Oct 2016 21:40:55 GMT",
+  "connection": "close" 
+}
+```
 
 ### Expected Body
 ```{ _id: '58000005c0683bc0b74ee6fc',
