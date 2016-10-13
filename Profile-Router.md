@@ -6,10 +6,11 @@ Allows users to create profile
 ```json
 { "x-powered-by": "Express",
   "content-type": "application/json; charset=utf-8",
-  "content-length": 176,
-  etag: "'W/"b0-oLrFRjOfGXnGCWvWsEZI+g"'",
-  date: 'Thu, 13 Oct 2016 22:13:54 GMT',
-  connection: 'close' }
+  "content-length": "176",
+  "etag": "W/b0-oLrFRjOfGXnGCWvWsEZI+g",
+  "date": "Thu, 13 Oct 2016 22:13:54 GMT",
+  "connection": "close"
+ }
 ```
 
 ### Expected Body
@@ -49,3 +50,8 @@ Allows users to read, update, or delete their profile.
   userID: '58000431ca5970c12c6c84fc',
   __v: 0 }
 ```
+
+## POST /api/profile/:profID/photo
+
+## DELETE /api/profile/:profID/photo/:id
+
