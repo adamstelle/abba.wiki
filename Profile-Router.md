@@ -5,9 +5,9 @@ Allows users to create profile
 ### Expected Headers
 ```json
 { "x-powered-by": "Express",
-  'content-type': 'application/json; charset=utf-8',
-  'content-length': '176',
-  etag: 'W/"b0-oLrFRjOfGXnGCWvWsEZI+g"',
+  "content-type": "application/json; charset=utf-8",
+  "content-length": 176,
+  etag: "'W/"b0-oLrFRjOfGXnGCWvWsEZI+g"'",
   date: 'Thu, 13 Oct 2016 22:13:54 GMT',
   connection: 'close' }
 ```
