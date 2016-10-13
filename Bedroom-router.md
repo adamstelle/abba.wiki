@@ -36,7 +36,8 @@ This route allows users to read, update, and destroy bedrooms by referencing a s
 
 ### Expected Headers
  ```json
-{ "x-powered-by": "Express",
+{
+ "x-powered-by": "Express",
   "content-type": "application/json; charset=utf-8",
   "content-length": "231",
   "etag": "W/e7-c+x13byafOPJ7jsSWntIFw",
