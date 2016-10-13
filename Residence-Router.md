@@ -78,4 +78,5 @@ This route is what allows a user to delete a residence using residence-Id in our
 {}
 
 ```
-###  No PUT request
+
+####  No PUT request
