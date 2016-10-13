@@ -7,7 +7,7 @@ Allows users to create profile
 { "x-powered-by": "Express",
   "content-type": "application/json; charset=utf-8",
   "content-length": "176",
-  "etag": "W/"b0-dGkRIInQxEHqF7JFG6+t2Q",
+  "etag": "W/"b0-dGkRIInQxEHqF7JFG6+t2Q"",
   "date": "Thu, 13 Oct 2016 21:59:08 GMT",
   "connection": "close" }
 ```
