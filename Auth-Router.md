@@ -34,7 +34,7 @@ This route is what allows an user to login in our app.
 { 
   "x-powered-by": "Express",
   "content-type": "text/html; charset=utf-8",
-  "content-length": "205",
+  "content-length": 205,
   "etag": "W/'cd-QDbR7TEvQsjCW/jZicuGug'",
   "date": "Thu, 13 Oct 2016 21:56:39 GMT",
   "connection": "close", 
