@@ -1,6 +1,6 @@
 ## POST /api/profile
 
-Allows users to create profile
+Allows users to create a profile.
 
 ### Expected Headers
 ```json
@@ -53,6 +53,8 @@ Allows users to read, update, or delete their profile.
 
 ## POST /api/profile/:profID/photo
 
+Allows users to upload a profile picture.
+
 ### Expected Headers
 ```json
 { "x-powered-by": "Express",
@@ -76,6 +78,8 @@ Allows users to read, update, or delete their profile.
 ```
 
 ## DELETE /api/profile/:profID/photo/:id
+
+Allows users to delete a profile picture.
 
 ### Expected Headers
 ```json
