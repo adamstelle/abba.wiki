@@ -29,6 +29,7 @@ This route allows users to create bedrooms
   "photos": [] 
 }
 ```
+## POST /api/bedroom/:bedroomID/photo
 
 ## GET, PUT, DELETE  /api/residence/:resID/bedroom/:bedID
 
@@ -63,5 +64,5 @@ This route allows users to read, update, and destroy bedrooms by referencing a s
 ```
 
 ## DELETE /api/bedroom/:bedroomID/photo/:id
-## POST /api/bedroom/:bedroomID/photo
+
 
