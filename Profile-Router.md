@@ -53,5 +53,35 @@ Allows users to read, update, or delete their profile.
 
 ## POST /api/profile/:profID/photo
 
+### Expected Headers
+```json
+{ "x-powered-by": "Express",
+  "content-type": "application/json; charset=utf-8",
+  "content-length": "303",
+  "etag": "W/'12f-slasSTYQ6zodlmyd8rDeew'",
+  "date": "Thu, 13 Oct 2016 22:26:25 GMT",
+  "connection": "close" }
+```
+
+### Expected Body
+```json 
+{ "__v": 0,
+  "name": "whidbey",
+  "caption": "beautiful property with a view",
+  "objectKey": "cb2d73360c93555fb407a2108e812bb9",
+  "imageURI": "https://cf401demo.s3.amazonaws.com/cb2d73360c93555fb407a2108e812bb9",
+  "userID": "58000a1108f384c1da72baa8",
+  "_id": "58000a1108f384c1da72baaa",
+  "created": "2016-10-13T22:26:25.337Z" }
+```
+
 ## DELETE /api/profile/:profID/photo/:id
+
+### Expected Headers
+```json
+{ "x-powered-by": "Express",
+  "etag": "W/'a-oQDOV50e1MN2H/N8GYi+8w'",
+  "date": "Thu, 13 Oct 2016 22:28:17 GMT",
+  "connection": "close" }
+```
 
