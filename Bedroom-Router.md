@@ -62,5 +62,6 @@ This route allows users to read, update, and destroy bedrooms by referencing a s
 }
 ```
 
-
+## /api/bedroom/:bedroomID/photo/:id
+## POST /api/bedroom/:bedroomID/photo
 
