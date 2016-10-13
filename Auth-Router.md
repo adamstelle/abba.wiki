@@ -24,6 +24,8 @@ This route is what allows an user to sign up in our app.
   
 ```
 
+---
+
 ## GET /api/login  
 
 This route is what allows an user to login in our app.  
